@@ -1,0 +1,9 @@
+{
+  "name": "chrome159-profile-kit",
+  "version": "159.0.8154",
+  "type": "module",
+  "description": "Google Chrome 159.0.8154.113 launch flag and policy preset builder",
+  "bin": {
+    "chrome-kit": "./src/chromeCli.mjs"
+  }
+}
